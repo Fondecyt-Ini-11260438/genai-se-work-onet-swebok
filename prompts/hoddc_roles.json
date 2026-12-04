@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "descripcion": "Inputs formales del Agente 1 (Keyword Identification Agent). Contiene los roles SFIA 9 y DDaT de cada cluster HODDC, extraídos directamente de las fuentes oficiales sin inferencia del LLM.",
+    "fuente_primaria": "documents/industria/dataset-sfia9-swebok4/SFIA9_SWEBOK4.csv",
+    "fuente_secundaria": "documents/replica/01-marco-taxonomico-sfia-swebok/referencias/ddat-roles-content-2026-08-11.csv",
+    "mapeo_ddat_hoddc": {
+      "Architecture": "Architecture",
+      "Chief digital and data": "Learning and Development",
+      "Data": "Data",
+      "IT operations": "IT Operations",
+      "Product and delivery": "Product",
+      "Quality assurance testing (QAT)": "Quality Assurance and Testing (QAT)",
+      "Software development": "Engineering",
+      "User-centred design": "User Centred Design"
+    },
+    "fecha_generacion": "2026-08-19",
+    "script": "documents/industria/arquitectura-agentes/agente1/generar-inputs.py"
+  },
+  "clusters": {
+    "Engineering": {
+      "roles_sfia9": [
+        "Application development practitioners",
+        "Application platform management practitioners",
+        "Application support practitioners",
+        "DevOps automation engineer",
+        "DevOps practice management",
+        "Infrastructure engineers",
+        "Infrastructure operations practitioners",
+        "Infrastructure platform management practitioners",
+        "Platform engineer",
+        "Site reliability engineer (SRE)",
+        "Software engineering practice management",
+        "Software engineering practitioners"
+      ],
+      "roles_ddat": [
+        "Development operations (DevOps) engineer",
+        "Frontend developer",
+        "Software developer"
+      ],
+      "nota": null
+    },
+    "Architecture": {
+      "roles_sfia9": [
+        "Architecture practice management",
+        "Data architecture practitioners",
+        "Enterprise architecture practitioners",
+        "Network architecture practitioners",
+        "Solution architecture practitioners",
+        "Technical architecture practitioners"
+      ],
+      "roles_ddat": [
+        "Business architect",
+        "Data architect",
+        "Enterprise architect",
+        "Network architect",
+        "Security architect",
+        "Solution architect",
+        "Technical architect"
+      ],
+      "nota": null
+    },
+    "Cyber Security": {
+      "roles_sfia9": [
+        "Incident management practitioners",
+        "Penetration testing practitioners",
+        "Security architecture practitioners",
+        "Security leadership, strategy and management",
+        "Security operations",
+        "Security risk management, audit and compliance",
+        "Vulnerability analysis practitioners"
+      ],
+      "roles_ddat": [],
+      "nota": "DDaT no define una familia explícita de Cyber Security. Los roles de este cluster provienen exclusivamente de SFIA 9."
+    },
+    "Data": {
+      "roles_sfia9": [
+        "Computational science practitioners",
+        "Data analytics practitioners",
+        "Data engineering practitioners",
+        "Data governance practitioners",
+        "Data operations practitioners",
+        "Data science practitioners",
+        "Machine learning engineering practitioners",
+        "Performance analysis practitioners"
+      ],
+      "roles_ddat": [
+        "Analytics engineer",
+        "Data analyst",
+        "Data engineer",
+        "Data ethicist",
+        "Data governance manager",
+        "Data scientist",
+        "Digital evaluator",
+        "Machine learning engineer",
+        "Performance analyst"
+      ],
+      "nota": null
+    },
+    "IT Operations": {
+      "roles_sfia9": [
+        "IT Service designer",
+        "Service desk practitioners",
+        "Service introduction practitioners",
+        "Service management architecture practitioners",
+        "Service operations practitioners"
+      ],
+      "roles_ddat": [
+        "Application operations engineer",
+        "Business relationship manager",
+        "Change and release manager",
+        "Command and control centre manager",
+        "End user computing engineer",
+        "IT service manager",
+        "Incident manager",
+        "Infrastructure engineer",
+        "Infrastructure operations engineer",
+        "Problem manager",
+        "Service desk manager",
+        "Service transition manager"
+      ],
+      "nota": null
+    },
+    "Learning and Development": {
+      "roles_sfia9": [
+        "Chief Data Officer",
+        "Chief Information Officer",
+        "Chief Information Security Officer",
+        "Chief Technology Officer",
+        "Learning & development (L&D) practitioners",
+        "Organisation design practitioners",
+        "Resource management practitioners",
+        "Teaching practitioners",
+        "Technology finance practitioners",
+        "Technology procurement practitioners",
+        "Workforce planning practitioners"
+      ],
+      "roles_ddat": [
+        "Chief data officer",
+        "Chief digital and information officer",
+        "Chief information security officer",
+        "Chief technology officer"
+      ],
+      "nota": "SFIA 9 agrupa roles C-suite (CDO, CTO, CISO, CIO) junto a L&D practitioners. DDaT los ubica en 'Chief digital and data'. El foco del SLR es L&D practitioners, no los C-suite."
+    },
+    "Product": {
+      "roles_sfia9": [
+        "Bid management practitioners",
+        "Business analysis practice management",
+        "Business analysis practitioners",
+        "Digital marketing practitioners",
+        "Product management practitioners",
+        "Sales and sales support practitioners",
+        "Service ownership practitioners"
+      ],
+      "roles_ddat": [
+        "Business analyst",
+        "Delivery manager",
+        "Digital portfolio manager",
+        "Product manager",
+        "Programme delivery manager",
+        "Service owner"
+      ],
+      "nota": "DDaT 'Product and delivery' incluye roles de entrega (Delivery manager, Programme delivery manager) que en SFIA 9 caen en Technology Delivery Management. Aquí se listan solo los roles de Product; TDM tiene su propia entrada."
+    },
+    "Quality Assurance and Testing (QAT)": {
+      "roles_sfia9": [
+        "Testing practice management",
+        "Testing practitioners"
+      ],
+      "roles_ddat": [
+        "Quality assurance test analyst",
+        "Test engineer",
+        "Test manager"
+      ],
+      "nota": null
+    },
+    "Technology Delivery Management": {
+      "roles_sfia9": [
+        "Agile change agents",
+        "Agile product management",
+        "Change management practitioners",
+        "Delivery management practitioners",
+        "Project delivery practice management",
+        "Project delivery practitioners"
+      ],
+      "roles_ddat": [],
+      "nota": null
+    },
+    "User Centred Design": {
+      "roles_sfia9": [
+        "Accessibility practitioners",
+        "Content design practitioners",
+        "Graphic design and visual communication practitioners",
+        "Interaction design practitioners",
+        "Service experience design practitioners",
+        "Technical writing practitioners",
+        "User experience practitioners",
+        "User research practitioners"
+      ],
+      "roles_ddat": [
+        "Accessibility specialist",
+        "Content designer",
+        "Content strategist",
+        "Graphic designer",
+        "Interaction designer",
+        "Service designer",
+        "Technical writer",
+        "User researcher"
+      ],
+      "nota": null
+    }
+  }
+}
